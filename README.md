@@ -41,6 +41,7 @@ The script only displays a directory listing. It does not copy, delete, upload, 
 - Hardware: ordinary USB flash drive (mass-storage device).
 - Automation application: USB AutoRun Creator – Editor.
 - Program launched: `GREEN_TERMINAL.VBS`.
+- Operating system: Windows 11 Home Single Language.
 - Observed result: the configured AutoRun workflow launched the VBS demonstration successfully.
 - VBS behavior: opened a maximized Command Prompt, set the console text color to green, and ran `dir /s`.
 
