@@ -34,19 +34,32 @@ A beginner-friendly, safety-first lab for understanding USB devices, Windows aut
 
 The script only displays a directory listing. It does not copy, delete, upload, or modify files.
 
+## Experiment log: USB AutoRun
+
+**Status: Successfully tested by the project owner.**
+
+- Hardware: ordinary USB flash drive (mass-storage device).
+- Automation application: USB AutoRun Creator – Editor.
+- Program launched: `GREEN_TERMINAL.VBS`.
+- Observed result: the configured AutoRun workflow launched the VBS demonstration successfully.
+- VBS behavior: opened a maximized Command Prompt, set the console text color to green, and ran `dir /s`.
+
+This confirms the tested USB AutoRun workflow on the owner's setup. It does **not** mean the flash drive has become a USB HID keyboard. AutoRun and HID are separate technologies, and AutoRun behavior can depend on the Windows version, security settings, and any required companion software. Do not assume it will launch automatically on other computers.
+
 ## Learning path
 
 1. Read [the USB HID starter guide](docs/USB_HID_STARTER_GUIDE.md).
 2. Run the local Windows automation sample.
-3. Identify whether your programmable board supports USB HID.
-4. Test only a harmless keyboard demonstration on a computer you control.
-5. Record the hardware model, firmware, Windows version, and observed behavior.
+3. Review the USB AutoRun experiment above.
+4. Identify whether separate programmable hardware supports USB HID.
+5. Test only a harmless keyboard demonstration on a computer you control.
+6. Record the hardware model, firmware, Windows version, and observed behavior.
 
 ## Safety and authorization
 
 - Test only on devices and computers you own or have explicit permission to use.
 - Do not use this project to collect credentials, extract saved passwords, bypass security controls, or execute commands on someone else's computer.
-- Do not assume a USB drive's autorun behavior: modern Windows versions restrict automatic execution from USB mass-storage media.
+- Do not assume a USB drive's autorun behavior: Windows restricts automatic execution from USB mass-storage media, and third-party AutoRun tools may have additional requirements.
 - Review every script and payload before running or connecting hardware.
 
 ## License
