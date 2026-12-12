@@ -18,6 +18,7 @@ A beginner-friendly, safety-first lab for understanding USB devices, Windows aut
 .
 ├── README.md
 ├── docs/
+│   ├── USB_AUTORUN_SETUP.md
 │   └── USB_HID_STARTER_GUIDE.md
 └── scripts/
     └── GREEN_TERMINAL.VBS
@@ -36,22 +37,27 @@ The script only displays a directory listing. It does not copy, delete, upload, 
 
 ## Experiment log: USB AutoRun
 
-**Status: Successfully tested by the project owner.**
+**Status: Successfully demonstrated on the project owner's setup.**
 
 - Hardware: ordinary USB flash drive (mass-storage device).
-- Automation application: USB AutoRun Creator – Editor.
-- Program launched: `GREEN_TERMINAL.VBS`.
-- Operating system: Windows 11 Home Single Language.
-- Observed result: the configured AutoRun workflow launched the VBS demonstration successfully.
-- VBS behavior: opened a maximized Command Prompt, set the console text color to green, and ran `dir /s`.
+- Application shown in the recording: SamLogic USB AutoRun Creator.
+- Script selected: `G:\green_terminal.vbs`.
+- Destination shown: USB drive root (`G:\`).
+- Files reported as created/copied by the application: `AUTORUN.INF`, `STARTDOC.EXE`, `STARTDOC.INF`, and `GREEN_TERMINAL.VBS`.
+- Operating system recorded by the project owner: Windows 11 Home Single Language.
+- Observed result: a maximized Command Prompt displayed green text and ran `dir /s`.
 
-This confirms the tested USB AutoRun workflow on the owner's setup. It does **not** mean the flash drive has become a USB HID keyboard. AutoRun and HID are separate technologies, and AutoRun behavior can depend on the Windows version, security settings, and any required companion software. Do not assume it will launch automatically on other computers.
+**Important limitation:** The application window states that automatic opening works on computers where USB AutoRun Creator is installed. The recordings do not establish universal execution on other computers or a successful second-computer test. Do not assume that an ordinary USB drive will launch scripts automatically on arbitrary Windows systems.
+
+See [the USB AutoRun setup and experiment notes](docs/USB_AUTORUN_SETUP.md) for the observed configuration, generated files, requirements, limitations, and safe retest checklist.
+
+This workflow does **not** turn the flash drive into a USB HID keyboard. AutoRun-style software workflows and USB HID are separate technologies.
 
 ## Learning path
 
 1. Read [the USB HID starter guide](docs/USB_HID_STARTER_GUIDE.md).
 2. Run the local Windows automation sample.
-3. Review the USB AutoRun experiment above.
+3. Review the [USB AutoRun experiment](docs/USB_AUTORUN_SETUP.md).
 4. Identify whether separate programmable hardware supports USB HID.
 5. Test only a harmless keyboard demonstration on a computer you control.
 6. Record the hardware model, firmware, Windows version, and observed behavior.
