@@ -1,0 +1,54 @@
+# Pendrive to USB Rubber Ducky? — USB HID Learning Lab
+
+A beginner-friendly, safety-first lab for understanding USB devices, Windows automation, and USB Human Interface Device (HID) demonstrations.
+
+> **Important:** An ordinary USB flash drive cannot normally be turned into a USB Rubber Ducky by adding a VBS file or changing its contents. Most flash drives expose USB Mass Storage functionality; a Rubber Ducky acts as a USB keyboard (HID). That requires hardware whose firmware/controller supports HID emulation, or a separate programmable HID-capable board.
+
+## Goals
+
+- Learn the difference between USB Mass Storage and USB HID.
+- Understand what Windows Script Host (VBScript) can automate locally.
+- Run harmless CMD demonstrations on a computer you own or are authorized to use.
+- Explore benign USB HID keyboard demonstrations using suitable programmable hardware.
+- Document Windows security controls and safe testing practices.
+
+## Repository layout
+
+```text
+.
+├── README.md
+├── docs/
+│   └── USB_HID_STARTER_GUIDE.md
+└── scripts/
+    └── GREEN_TERMINAL.VBS
+```
+
+## Quick start: GREEN_TERMINAL.VBS
+
+1. Download `scripts/GREEN_TERMINAL.VBS`.
+2. Open it in Notepad and review the contents.
+3. Save it with the `.vbs` extension if needed.
+4. Run it on your own Windows PC.
+5. A maximized Command Prompt opens, changes its text to green, and lists the current directory recursively with `dir /s`.
+6. Close the Command Prompt with `exit` or the window close button.
+
+The script only displays a directory listing. It does not copy, delete, upload, or modify files.
+
+## Learning path
+
+1. Read [the USB HID starter guide](docs/USB_HID_STARTER_GUIDE.md).
+2. Run the local Windows automation sample.
+3. Identify whether your programmable board supports USB HID.
+4. Test only a harmless keyboard demonstration on a computer you control.
+5. Record the hardware model, firmware, Windows version, and observed behavior.
+
+## Safety and authorization
+
+- Test only on devices and computers you own or have explicit permission to use.
+- Do not use this project to collect credentials, extract saved passwords, bypass security controls, or execute commands on someone else's computer.
+- Do not assume a USB drive's autorun behavior: modern Windows versions restrict automatic execution from USB mass-storage media.
+- Review every script and payload before running or connecting hardware.
+
+## License
+
+No license has been added yet. Until one is chosen, the repository is publicly viewable but reuse is not automatically granted.
